@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAE Sustainability: Heritage to Net Zero 2050</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Dark Background */
+            background-color: #0d1117; /* Very dark slate */
+        }
+        .section-card {
+            /* Darker card background */
+            background-color: #1f2937;
+            box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .section-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.6);
+        }
+        /* Updated accent color for icons (Teal gradient) */
+        .icon-box {
+            background: linear-gradient(135deg, #14b8a6, #0d9488);
+        }
+        
+        /* NEW: Pulsing animation for the main banner */
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 5px rgba(20, 184, 166, 0.5); }
+            50% { box-shadow: 0 0 25px rgba(20, 184, 166, 0.9), 0 0 40px rgba(20, 184, 166, 0.3); }
+            100% { box-shadow: 0 0 5px rgba(20, 184, 166, 0.5); }
+        }
+        .banner-glow {
+            /* Apply pulse animation to the banner */
+            animation: pulse-glow 4s infinite ease-in-out;
+            border: 2px solid #14b8a6; /* Teal border for definition */
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-200">
+
+    <!-- Header & Hero Section (Darker Background) -->
+    <header class="bg-gray-900 shadow-xl sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            
+            <!-- Logo/Title and Credit Line (Wrapped in a flex div) -->
+            <div class="flex items-end space-x-4">
+                <h1 class="text-2xl font-bold text-teal-400">
+                    <span class="hidden sm:inline">UAE Sustainability</span>
+                    <span class="sm:hidden">Sust. UAE</span>
+                </h1>
+                <!-- Student Credit -->
+                <p class="text-xs text-gray-400 hidden sm:block mb-0.5">
+                    Made by <span class="text-teal-300 font-medium">Abdullah Imtiaz</span> | Al Murroj School, Grade 10 A
+                </p>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="space-x-4 text-sm font-medium hidden sm:flex">
+                <a href="#vision" class="text-gray-400 hover:text-teal-400 transition duration-150">Vision 2050</a>
+                <a href="#heritage" class="text-gray-400 hover:text-teal-400 transition duration-150">Heritage</a>
+                <a href="#habits" class="text-gray-400 hover:text-teal-400 transition duration-150">Daily Impact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-4 md:p-8">
+
+        <!-- Banner Introduction (Teal with Glow Animation) -->
+        <section class="mb-12 bg-teal-800 text-white p-8 rounded-xl shadow-2xl banner-glow">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-3">
+                Future Green: UAE's Path to Net Zero
+            </h2>
+            <p class="text-xl font-light text-teal-200">
+                Exploring the nation's ambitious sustainability goals for 2050, rooted in the resource-saving wisdom of its ancestors.
+            </p>
+        </section>
+
+        <!-- Section 1: UAE Net Zero by 2050 Vision -->
+        <section id="vision" class="mb-16">
+            <h3 class="text-3xl font-bold text-teal-400 mb-8 border-b-2 border-teal-700 pb-2">
+                Vision 2050: A Strategic Initiative
+            </h3>
+            
+            <p class="text-lg mb-8 text-gray-300">
+                The <span class="font-bold">UAE Net Zero by 2050 Strategic Initiative</span> is a national commitment to achieve net-zero greenhouse gas emissions by the mid-century, making the Emirates a regional leader in climate action. This strategy drives innovation across six major sectors: Power, Industry, Transport, Buildings, Waste, and Agriculture.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- Card 1: Clean Energy (bg-gray-800) -->
+                <div class="section-card p-6 rounded-xl border border-gray-700">
+                    <div class="icon-box w-12 h-12 rounded-full flex items-center justify-center mb-4 text-white">
+                        <!-- Icon: Sun/Energy -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-medium"><circle cx="12" cy="12" r="4"/><path d="M12 4h.01"/><path d="M16 4.07A7.85 7.85 0 0 0 12 2a8 8 0 0 0-4 1.07"/><path d="M20 12h.01"/><path d="M19.93 8A7.85 7.85 0 0 0 22 12a8 8 0 0 0-1.07 4"/><path d="M12 20h.01"/><path d="M8 19.93A7.85 7.85 0 0 0 12 22a8 8 0 0 0 4-1.07"/><path d="M4 12h.01"/><path d="M4.07 16A7.85 7.85 0 0 0 2 12a8 8 0 0 0 1.07-4"/></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2 text-teal-400">Clean Energy Dominance</h4>
+                    <p class="text-sm text-gray-400">Major investments in solar (Al Dhafra) and nuclear (Barakah) to generate 30% of energy from clean sources by 2031. <span class="font-bold">Goal:</span> Triple renewable energy capacity.</p>
+                </div>
+
+                <!-- Card 2: Innovation & Tech -->
+                <div class="section-card p-6 rounded-xl border border-gray-700">
+                    <div class="icon-box w-12 h-12 rounded-full flex items-center justify-center mb-4 text-white">
+                        <!-- Icon: Atom/Innovation -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-atom"><circle cx="12" cy="12" r="4"/><path d="M20.2 20.2c2.4-2.4 2.4-6.6 0-9s-6.6-2.4-9 0"/><path d="M3.8 3.8c-2.4 2.4-2.4 6.6 0 9s6.6 2.4 9 0"/><path d="M17.4 6.6c-2.4-2.4-6.6-2.4-9 0s-2.4 6.6 0 9"/></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2 text-teal-400">Hydrogen & Carbon Capture</h4>
+                    <p class="text-sm text-gray-400">The National Hydrogen Strategy and industrial-scale Carbon Capture, Utilization, and Storage (CCUS) projects are key to decarbonizing heavy industry and transport.</p>
+                </div>
+
+                <!-- Card 3: Circular Economy -->
+                <div class="section-card p-6 rounded-xl border border-gray-700">
+                    <div class="icon-box w-12 h-12 rounded-full flex items-center justify-center mb-4 text-white">
+                        <!-- Icon: Recycle -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-recycle"><path d="M7 19H4.85A1.85 1.85 0 0 1 3 17.15v-3.73a1.85 1.85 0 0 1 1.85-1.85H7"/><path d="M12.92 6.55H7L5 10l5 3.5-3.5 5.5H16.4a2 2 0 0 0 2-2V9.5"/><path d="M13 18V6l-3.5 5.5 3.5-3.5 5 3.5V6"/></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-2 text-teal-400">Resource Reuse & Waste</h4>
+                    <p class="text-sm text-gray-400">Shifting to a circular economy model. Initiatives like the Dubai Waste-to-Energy plant reduce landfill reliance and turn waste into a valuable power source.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Heritage of Resource Saving -->
+        <section id="heritage" class="mb-16">
+            <h3 class="text-3xl font-bold text-teal-400 mb-8 border-b-2 border-teal-700 pb-2">
+                Lessons from the Past: Life without AC
+            </h3>
+            
+            <p class="text-lg mb-8 text-gray-300">
+                Traditional Emirati life was a masterclass in passive design and resource conservation, relying on smart architecture and community wisdom to thrive in the harsh desert environment.
+            </p>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Heritage Card 1: Barjeel (Cooling) -->
+                <div class="section-card p-4 rounded-xl border-t-4 border-amber-500">
+                    <p class="text-3xl mb-2">🌬️</p>
+                    <h4 class="font-bold text-lg text-gray-100">Wind Catchers (Barjeel)</h4>
+                    <p class="text-sm text-gray-400">Vertical structures that channeled high, cooler breezes down into the house, providing natural, non-electric cooling.</p>
+                </div>
+                <!-- Heritage Card 2: Falaj (Water) -->
+                <div class="section-card p-4 rounded-xl border-t-4 border-blue-500">
+                    <p class="text-3xl mb-2">💧</p>
+                    <h4 class="font-bold text-lg text-gray-100">Falaj System</h4>
+                    <p class="text-sm text-gray-400">An ancient, gravity-fed canal network for efficient, shared water management and irrigation from underground sources.</p>
+                </div>
+                <!-- Heritage Card 3: Walls (Insulation) -->
+                <div class="section-card p-4 rounded-xl border-t-4 border-yellow-700">
+                    <p class="text-3xl mb-2">🧱</p>
+                    <h4 class="font-bold text-lg text-gray-100">Thick, Light Walls</h4>
+                    <p class="text-sm text-gray-400">Thick mud-brick or coral walls reflected sun and provided superior thermal insulation, keeping interiors cool during the day.</p>
+                </div>
+                <!-- Heritage Card 4: Date Palm (Circular) -->
+                <div class="section-card p-4 rounded-xl border-t-4 border-green-600">
+                    <p class="text-3xl mb-2">🌴</p>
+                    <h4 class="font-bold text-lg text-gray-100">The Date Palm</h4>
+                    <p class="text-sm text-gray-400">A zero-waste resource: provided food, shelter (fronds for roofing), shade, and materials for crafts and tools.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Modern Habits for Sustainability -->
+        <section id="habits" class="mb-16">
+            <h3 class="text-3xl font-bold text-teal-400 mb-8 border-b-2 border-teal-700 pb-2">
+                Your Impact: Daily Habits for a Greener Present
+            </h3>
+            
+            <p class="text-lg mb-8 text-gray-300">
+                Applying the conservation mindset of the past to our modern lives creates significant collective impact. Here is how you can contribute to the UAE's sustainability journey today:
+            </p>
+
+            <div class="space-y-4">
+                
+                <!-- Habit 1: Energy -->
+                <div class="section-card p-6 rounded-xl border-l-4 border-teal-500">
+                    <h4 class="text-xl font-semibold mb-1 text-teal-400">Energy & Cooling Efficiency</h4>
+                    <p class="text-gray-400"><span class="font-bold">Action:</span> Set your A/C to $24^\circ \text{C}$ and use fans to circulate air. Turn off lights and appliances when not in use. Replace old bulbs with LED.</p>
+                </div>
+
+                <!-- Habit 2: Water -->
+                <div class="section-card p-6 rounded-xl border-l-4 border-teal-500">
+                    <h4 class="text-xl font-semibold mb-1 text-teal-400">Mindful Water Consumption</h4>
+                    <p class="text-gray-400"><span class="font-bold">Action:</span> Take shorter showers and fix leaks immediately. Use reusable bottles instead of single-use plastic, as desalination (water production) is highly energy-intensive.</p>
+                </div>
+
+                <!-- Habit 3: Waste -->
+                <div class="section-card p-6 rounded-xl border-l-4 border-teal-500">
+                    <h4 class="text-xl font-semibold mb-1 text-teal-400">Reduce, Reuse, Recycle</h4>
+                    <p class="text-gray-400"><span class="font-bold">Action:</span> Carry reusable shopping bags. Separate your waste for recycling. Buy local produce (e.g., from hydroponic farms) to reduce food miles and packaging waste.</p>
+                </div>
+
+                <!-- Habit 4: Transport -->
+                <div class="section-card p-6 rounded-xl border-l-4 border-teal-500">
+                    <h4 class="text-xl font-semibold mb-1 text-teal-400">Green Commuting</h4>
+                    <p class="text-gray-400"><span class="font-bold">Action:</span> Utilize the public transport network (Metro, buses) or carpool. For short distances, walk or cycle to reduce emissions and improve personal health.</p>
+                </div>
+
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="text-center py-6 border-t border-gray-800 mt-12 text-sm text-gray-600">
+            <p>&copy; 2025 UAE Sustainability Initiative. Inspired by Heritage, Driven by Vision 2050.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
